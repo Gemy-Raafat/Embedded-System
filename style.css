@@ -1,0 +1,454 @@
+/* Reset */
+/* Animated Gradient Background */
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+
+  background: linear-gradient(
+    -45deg,
+    #0f2027,
+    #203a43,
+    #2c5364,
+    #1e3c72
+  );
+
+  background-size: 400% 400%;
+
+  animation: gradientBG 12s ease infinite;
+
+  min-height: 100vh;
+}
+
+/* Animation */
+
+@keyframes gradientBG {
+
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+
+}
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Segoe UI', sans-serif;
+}
+
+/* Light Mode */
+
+body {
+background: linear-gradient(
+135deg,
+#4facfe,
+#00f2fe
+);
+
+height: 100vh;
+
+display: flex;
+flex-direction: column;
+
+justify-content: center;
+align-items: center;
+
+transition: 0.4s;
+}
+
+/* Dark Mode */
+
+body.dark {
+
+background: linear-gradient(
+135deg,
+#141e30,
+#243b55
+);
+
+color: white;
+
+}
+
+/* Container */
+
+.container {
+
+width: 100%;
+max-width: 500px;
+
+}
+
+/* Card */
+
+.card {
+
+background: white;
+
+padding: 40px;
+
+border-radius: 20px;
+
+box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+
+text-align: center;
+
+transition: 0.4s;
+
+}
+
+body.dark .card {
+
+background: #1e1e2f;
+
+}
+
+/* Title */
+
+.title {
+
+font-size: 28px;
+
+margin-bottom: 10px;
+
+color: #333;
+
+}
+
+body.dark .title {
+
+color: white;
+
+}
+
+.subtitle {
+
+margin-bottom: 25px;
+
+color: gray;
+
+}
+
+/* Inputs */
+
+input[type="text"] {
+
+width: 100%;
+
+padding: 12px;
+
+margin-bottom: 15px;
+
+border-radius: 10px;
+
+border: 1px solid #ccc;
+
+font-size: 16px;
+
+}
+
+/* Section */
+
+.section-box {
+
+text-align: left;
+
+margin-bottom: 20px;
+
+}
+
+.section-box label {
+
+display: block;
+
+margin-top: 8px;
+
+}
+
+/* Start Button */
+
+.start-btn {
+
+width: 100%;
+
+padding: 14px;
+
+background: linear-gradient(
+45deg,
+#ff7e5f,
+#feb47b
+);
+
+border: none;
+
+border-radius: 12px;
+
+color: white;
+
+font-size: 16px;
+
+cursor: pointer;
+
+transition: 0.3s;
+
+}
+
+.start-btn:hover {
+
+transform: scale(1.05);
+
+}
+
+/* Dark Mode Button */
+
+#modeToggle {
+
+margin-top: 15px;
+
+padding: 10px;
+
+border-radius: 10px;
+
+border: none;
+
+cursor: pointer;
+
+}
+
+/* Footer */
+
+footer {
+
+margin-top: 20px;
+
+font-size: 14px;
+
+color: white;
+
+}
+
+/* Animation */
+
+.fade-in {
+
+animation: fadeIn 1s ease;
+
+}
+
+@keyframes fadeIn {
+
+from {
+opacity: 0;
+transform: translateY(20px);
+}
+
+to {
+opacity: 1;
+transform: translateY(0);
+}
+
+}
+.exam-container {
+
+width: 90%;
+max-width: 700px;
+
+background: white;
+
+padding: 30px;
+
+border-radius: 20px;
+
+box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+
+}
+
+.progress-box {
+
+width: 100%;
+
+height: 10px;
+
+background: #ddd;
+
+border-radius: 10px;
+
+margin-bottom: 20px;
+
+}
+
+#progressBar {
+
+height: 100%;
+
+width: 0%;
+
+background: linear-gradient(
+45deg,
+#ff7e5f,
+#feb47b
+);
+
+border-radius: 10px;
+
+transition: 0.3s;
+
+}
+
+.buttons {
+
+display: flex;
+
+justify-content: space-between;
+
+margin-top: 20px;
+
+}
+
+.submit-btn {
+
+margin-top: 20px;
+
+width: 100%;
+
+padding: 12px;
+
+background: green;
+
+color: white;
+
+border: none;
+
+border-radius: 10px;
+
+cursor: pointer;
+
+}
+.result-container {
+
+width: 90%;
+max-width: 600px;
+
+background: white;
+
+padding: 30px;
+
+border-radius: 20px;
+
+box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+
+text-align: center;
+
+}
+
+.student-info {
+
+margin-bottom: 20px;
+
+text-align: left;
+
+}
+
+.score-box {
+
+margin-top: 20px;
+
+}
+
+#resultProgress {
+
+height: 10px;
+
+width: 0%;
+
+background: linear-gradient(
+45deg,
+green,
+lime
+);
+
+border-radius: 10px;
+
+transition: 1s;
+
+}
+
+.restart-btn {
+
+margin-top: 25px;
+
+padding: 12px;
+
+width: 100%;
+
+background: #ff7e5f;
+
+color: white;
+
+border: none;
+
+border-radius: 10px;
+
+cursor: pointer;
+
+font-size: 16px;
+
+}
+/* Modern Button */
+
+button {
+
+  padding: 12px 25px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: linear-gradient(
+    45deg,
+    #00c6ff,
+    #0072ff
+  );
+
+  color: white;
+
+  font-size: 16px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+
+}
+
+/* Hover Effect */
+
+button:hover {
+
+  transform: scale(1.08);
+
+  box-shadow:
+    0 0 10px #00c6ff,
+    0 0 25px #0072ff;
+
+}
+
+/* Click Effect */
+
+button:active {
+
+  transform: scale(0.95);
+
+}

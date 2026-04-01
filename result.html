@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Exam Result</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="result-container fade-in">
+
+<h1>Exam Result 🎓</h1>
+
+<div class="student-info">
+
+<p>
+<strong>Name:</strong>
+<span id="resultName"></span>
+</p>
+
+<p>
+<strong>ID:</strong>
+<span id="resultId"></span>
+</p>
+
+<p>
+<strong>Track:</strong>
+<span id="resultSection"></span>
+</p>
+
+</div>
+
+<div class="score-box">
+
+<h2 id="scoreText"></h2>
+
+<div class="progress-box">
+
+<div id="resultProgress"></div>
+
+</div>
+
+<p id="detailsText"></p>
+
+</div>
+
+<button 
+class="restart-btn"
+onclick="restartExam()">
+
+Restart Exam 🔄
+
+</button>
+
+</div>
+
+<script src="questions.js"></script>
+<script src="result.js"></script>
+
+</body>
+</html>
